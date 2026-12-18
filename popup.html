@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu AdBlock</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <div class="logo">🛡️</div>
+      <div>
+        <h1>Meu AdBlock</h1>
+        <p>Proteção inteligente</p>
+      </div>
+    </header>
+
+    <section class="protection">
+
+      <div class="status-info">
+        <span class="status-dot" id="statusDot"></span>
+
+        <div>
+          <strong id="statusText">Verificando...</strong>
+          <p id="statusDescription">Aguarde um instante</p>
+        </div>
+      </div>
+
+      <button id="toggleButton">
+        Carregando...
+      </button>
+
+    </section>
+
+    <section class="statistics">
+      <div class="stat-icon">🚫</div>
+
+      <div>
+        <strong id="blockedCount">--</strong>
+        <p>Solicitações bloqueadas</p>
+      </div>
+    </section>
+
+    <footer>
+      Meu AdBlock • Versão 1.2
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>
